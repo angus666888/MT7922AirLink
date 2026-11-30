@@ -1,5 +1,5 @@
 # MT7922AirLink
-完全原生体验的MT7922Macos驱动
+完全原生体验的MT7922Macos驱动，所有驱动均无依赖。尊重版权，不要随意更改驱动内文件，否则后果自负。
 
 蓝牙在：https://github.com/angus666888/MT7922Bluetooth
 
