@@ -7,5 +7,9 @@ ios27采用quic隔空投送，稳定，高速。
 如果想获得最佳体验，建议使用os26+
 
 本项目
+
 wifi部分仅基于linux/mt76获得相关MT7922固件接口以及固定寄存器地址等信息
+
 蓝牙部分仅基于linux/bluetooth/btmtk.c与linux/bluetooth/btusb.c
+
+关于固件基于linux-firmware，wifi蓝牙固件均如此，未进行修改
