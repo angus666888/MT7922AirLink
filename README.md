@@ -3,7 +3,7 @@
 
 蓝牙在：https://github.com/angus666888/MT7922Bluetooth
 
-ios18采用传统隔空投送，稳定性不佳（怪苹果去，我ios27投18都失败）
+ios18采用传统隔空投送，稳定性不佳，修复中
 
 ios27采用quic隔空投送，稳定，高速。
 
