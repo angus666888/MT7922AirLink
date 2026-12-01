@@ -1,1 +1,14 @@
-1
+两个方式
+方法1.使用各种方法获得你的网卡设备地址
+给出如下方案：
+[1]翻dsdt(高手必备，都是高手了我就给思路)
+[2]安装驱动后运行如下指令
+
+ioreg -lw0 -p IODeviceTree | awk '/<class IOPCIDevice/{blk=$0"\n"; next} blk{blk=blk$0"\n"; if($0 ~ /^[| ]*\}/){if(blk ~ /pci14c3,|c3140000/){print blk} blk=""}}' | grep -E '(\+-o|acpi-path|IOName|vendor-id|device-id|pcidebug)'
+
+找到类似"acpi-path" = "IOACPIPlane:/_SB/PCI0@0/RP14@1d0005/PXSX@0"
+
+去掉@后内容
+得到_SB.PCI0.RP14.PXSX
+修改两处externel里面的地址，注意两个不是同一级
+修改scope内
