@@ -1,4 +1,4 @@
-# MT7922AirLink
+# MT7922AirLink，v89存在bug，可以找找v79
 
 Native macOS driver for MediaTek MT7922. Standalone, zero dependencies.
 
