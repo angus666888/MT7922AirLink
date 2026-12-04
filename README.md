@@ -1,13 +1,18 @@
 # MT7922AirLink
 
-Native macOS driver for MediaTek MT7922. Standalone, zero dependencies.早期版本由我全权开发。后期版本与Xelon233协同开发。他太懒了，让他上传搞个contributor都不高兴，特此申明。
+Native macOS driver for MediaTek MT7922. Standalone, zero dependencies.
 
 **Bluetooth Driver:** [MT7922Bluetooth](https://github.com/angus666888/MT7922Bluetooth)
 
 ---
 
+> [!WARNING]
+> **更新与替换驱动必读**：本驱动涉及固件加载，由于 macOS 下 FAT32 分区存在缓存机制问题，替换驱动时**请务必先删除旧驱动并清空废纸篓，再将新驱动复制进去**。直接覆盖可能导致开机 Kernel Panic 或固件加载异常，进而引发网卡死锁。若不慎触发死锁，请切换至 Windows 系统刷新硬件状态后再返回 macOS。
+
 > [!IMPORTANT]
 > 使用前请先确认网卡的 PCIe `VID:PID`。若设备命中 `14c3:7922`，请参阅文末的 [14c3:7922 设备说明](#14c37922-设备说明)。
+
+---
 
 ## Overview
 
@@ -37,6 +42,12 @@ MT7922AirLink 为 MT7922 无线网卡提供完全原生的 macOS 体验。所有
 
 1. **默认容错**：本驱动已内置加载容错机制，常规情况下无需额外配置 SSDT 即可正常使用。
 2. **睡眠 Panic 处理**：若系统在睡眠唤醒后出现内核崩溃（Kernel Panic），请按照仓库内 `f*cksunrise.txt` 的说明修改 SSDT，并将其添加至 OpenCore 中加载。
+
+---
+
+## Credits
+
+本项目早期版本由作者独立开发，后期版本与 **Xelon233** 协同开发（因本人懒得提交代码挂 Contributor，特此说明致谢）。
 
 ---
 
