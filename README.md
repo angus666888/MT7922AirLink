@@ -19,7 +19,7 @@ Native macOS driver for MediaTek MT7922. Standalone, zero dependencies.
 MT7922AirLink 为 MediaTek MT7922 无线网卡提供完全原生的 macOS 体验。所有驱动组件均为独立实现，不依赖任何第三方框架或注入工具。
 
 - **推荐系统**：建议使用 **macOS 26 及以上版本**，以获得最佳的稳定性与性能表现。
-- **Wi-Fi 6 (802.11ax)**：原生支持 80 MHz 2SS HE 高速无线连接，日常收发与大流量吞吐稳定。
+- **Wi-Fi 6 (802.11ax)**：原生支持 80 MHz 2SS HE awdl高速无线连接，不阻断wifi，日常收发与大流量吞吐稳定。网络普通data 160mhz待测试，群友反馈可用。
 - **AirDrop (iOS 18)**：传统隔空投送协议，已修复，双向收发正常。
 - **AirDrop (iOS 27)**：QUIC 隔空投送协议，双向高速稳定传输。
 - **电源管理**：支持 PCIe ASPM（L1 / L1.1 / L1.2）及空闲动态轮询退避，降低待机唤醒与空载功耗。
