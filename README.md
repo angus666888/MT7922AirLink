@@ -5,6 +5,8 @@ Native macOS driver for MediaTek MT7922. Standalone, zero dependencies.
 **Bluetooth Driver:** [MT7922Bluetooth](https://github.com/angus666888/MT7922Bluetooth)
 
 ---
+> [!IMPORTANT]
+> 本驱动已经进入稳定状态，有问题在issue提出后修复。
 
 > [!WARNING]
 > **更新与替换驱动必读**：本驱动涉及固件加载，由于 macOS 下 FAT32 分区存在缓存机制问题，替换驱动时**请务必先删除旧驱动并清空废纸篓，再将新驱动复制进去**。直接覆盖可能导致开机 Kernel Panic 或固件加载异常，进而引发网卡死锁。若不慎触发死锁，请切换至 Windows 系统刷新硬件状态后再返回 macOS。
